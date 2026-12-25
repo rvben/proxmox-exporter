@@ -16,8 +16,8 @@ use crate::metrics::Metrics;
 #[derive(Parser, Debug)]
 #[command(author, version, about, long_about = None)]
 struct Config {
-    /// Proxmox VE server URL
-    #[arg(long, env = "PROXMOX_URL", default_value = "https://192.168.1.25:8006")]
+    /// Proxmox VE server URL (e.g., https://proxmox.example.com:8006)
+    #[arg(long, env = "PROXMOX_URL")]
     proxmox_url: String,
     
     /// Proxmox username (e.g., root@pam or user@pve)

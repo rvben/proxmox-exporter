@@ -50,7 +50,7 @@ A Prometheus exporter for Proxmox Virtual Environment (PVE) written in Rust. Thi
 
 The exporter can be configured via environment variables:
 
-- `PROXMOX_URL` - Proxmox server URL (default: https://192.168.1.25:8006)
+- `PROXMOX_URL` - Proxmox server URL, required (e.g., https://proxmox.example.com:8006)
 - `PROXMOX_USERNAME` - Username for authentication (e.g., root@pam)
 - `PROXMOX_PASSWORD` - Password for authentication
 - `METRICS_PORT` - Port to expose metrics on (default: 9221)
